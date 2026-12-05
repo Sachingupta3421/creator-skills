@@ -10,6 +10,8 @@ metadata:
     related_skills: [gpt-image-2-prompting]
 ---
 
+> Local note (modified copy): write in English unless asked otherwise; this overrides any Chinese examples. The `references/` files are not included.
+
 # FPV Immersive Video Prompting
 
 ## Overview
@@ -26,7 +28,7 @@ Use this for image-to-video workflows where the user wants:
 
 ## Core Principle
 
-Default to Chinese for all generated prompts, including GPT Image asset prompts, route-control image prompts, video prompts, negative prompts, and delivery notes, unless the user explicitly asks for English or a target tool requires English. Keep technical terms such as FPV, Seedance, Kling, Runway, Veo, one-shot, prompt, and path control in English when they are clearer.
+Default to English for all generated prompts unless the user asks for another language or the target tool requires it.
 
 Write the output as a small playable scene specification:
 
@@ -221,7 +223,7 @@ Before returning the prompt, check:
 - [ ] Negative constraints mention no route lines/arrows/numbers/markers in final video
 - [ ] Negative constraints mention no added/removed main targets
 - [ ] Red-line path-control mode is used only when the scene is route-shaped and large-scale, or the user explicitly requests it
-- [ ] Generated prompts are in Chinese by default unless the user explicitly requested English or a target tool requires English
+- [ ] Generated prompts are in English unless the user asked for another language
 - [ ] Final prompt is directly copyable
 
 ## References

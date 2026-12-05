@@ -14,6 +14,8 @@ metadata:
   category: seo
 ---
 
+> Local note (modified copy): the plugin scripts and reference files are not included. Skip every `${CLAUDE_PLUGIN_ROOT}` command and use the written checklists only.
+
 # Content Quality & E-E-A-T Analysis
 
 ## Google's "Who / How / Why" Test (canonical heuristic)
